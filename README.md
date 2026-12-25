@@ -5,9 +5,9 @@
   Built for Android, offline-first and private by design. Your progress stays on your device.
 </p>
 
-<p><img src="assets/showcase/momentum_plan_your_day_in_style.png" width="100%" alt="Plan your day with Momentum. Today shows completed and pending goals, Habits lists targets and streaks, and Tasks shows a bill due in January."></p>
+<p><img src="assets/showcase/momentum_plan_your_day_in_style.png" width="100%" alt="Momentum in light mode. Today shows 3 of 5 goals complete, Habits lists daily targets and streaks, and Tasks shows an electricity bill due January 5."></p>
 
-<p><img src="assets/showcase/momentum_progress_dashboard.png" width="100%" alt="Review progress in dark mode. The December calendar, seven-day Insights overview and Drink Water details show daily history and streaks."></p>
+<p><img src="assets/showcase/momentum_progress_dashboard.png" width="100%" alt="Momentum in dark mode. The December calendar shows daily history, Insights summarizes the past week, and Drink Water shows a four-day streak."></p>
 
 ## Make it fit your routine
 
