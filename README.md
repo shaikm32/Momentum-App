@@ -21,13 +21,6 @@
 
 [Explore all features →](FEATURES.md)
 
-## Experience Momentum
-
-<p align="center">
-  <a href="assets/video/momentum-light-tour.mp4"><img src="assets/video/light-preview.png" width="49%" alt="Experience Momentum in Light Mode"></a>
-  <a href="assets/video/momentum-dark-tour.mp4"><img src="assets/video/dark-preview.png" width="49%" alt="Experience Momentum in Dark Mode"></a>
-</p>
-
 ---
 
 <p align="center">
